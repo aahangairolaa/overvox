@@ -12,7 +12,7 @@
 //   { t:'pjoin', id } / { t:'pleave' }            { t:'msg', text }
 //   { t:'go', code, mode }  leader only
 //   { t:'look', lk:{ look, gun, skin } }   your outfit + gun, shown to your party on their home screen (v2.9.1)
-export const FR_MAX = 10, PARTY_MAX = 4, PARTY_GRACE = 20000;
+export const FR_MAX = 10, PARTY_MAX = 5, PARTY_GRACE = 20000;
 
 export function socialHub(env) {
   const H = { on: new Map(), fr: new Map(), names: new Map(), looks: new Map(), parties: new Map(), partyOf: new Map(), seq: 0, gone: new Map() };
